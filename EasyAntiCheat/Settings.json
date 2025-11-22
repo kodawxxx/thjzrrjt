@@ -1,0 +1,11 @@
+{
+	"title"											: "Vibes",
+	"executable"									: "FortniteGame/Binaries/Win64/FortniteClient-Win64-Shipping.exe",
+	"productid"										: "f9c88f08f043420091a580017e8e494d",
+	"sandboxid"										: "ae52e4f01c52437989cbd9ae37f6e6ca",
+	"deploymentid"									: "0d23335518e449b0bda46a71022aa896",
+	"requested_splash"								: "EasyAntiCheat/SplashScreen.png",
+	"wait_for_game_process_exit"					: "true",
+	"hide_bootstrapper"								: "false",
+	"hide_gui"										: "false"
+}
